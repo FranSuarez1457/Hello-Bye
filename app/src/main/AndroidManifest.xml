@@ -22,6 +22,9 @@
             </intent-filter>
         </activity>
 
+        <activity
+            android:name=".bye.ByeActivity"
+            android:exported="false" />
 
     </application>
 

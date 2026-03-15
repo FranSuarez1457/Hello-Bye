@@ -2,17 +2,17 @@ package es.ulpgc.eite.da.hello_bye.app;
 
 
 import es.ulpgc.eite.da.hello_bye.hello.HelloState;
+import es.ulpgc.eite.da.hello_bye.bye.ByeState;
 
 public class AppMediator {
 
     private static AppMediator INSTANCE;
     private HelloState helloState;
+    private ByeState byeState;
     private HelloToByeState helloToByeState;
     private ByeToHelloState byeToHelloState;
 
     private AppMediator() {
-        //helloState = new HelloState();
-        //byeState = new ByeState();
     }
 
     public static void resetInstance() {
@@ -35,6 +35,14 @@ public class AppMediator {
 
     public void setHelloState(HelloState state) {
         this.helloState = state;
+    }
+
+    public ByeState getByeState() {
+        return byeState;
+    }
+
+    public void setByeState(ByeState state) {
+        this.byeState = state;
     }
 
     public HelloToByeState getHelloToByeState() {
